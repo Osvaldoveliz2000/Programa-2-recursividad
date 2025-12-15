@@ -1,0 +1,14 @@
+C:\Users\Usuario\source\repos\Programa 2 recurcividad\bin\Debug\net8.0\Programa 2 recurcividad.exe
+C:\Users\Usuario\source\repos\Programa 2 recurcividad\bin\Debug\net8.0\Programa 2 recurcividad.deps.json
+C:\Users\Usuario\source\repos\Programa 2 recurcividad\bin\Debug\net8.0\Programa 2 recurcividad.runtimeconfig.json
+C:\Users\Usuario\source\repos\Programa 2 recurcividad\bin\Debug\net8.0\Programa 2 recurcividad.dll
+C:\Users\Usuario\source\repos\Programa 2 recurcividad\bin\Debug\net8.0\Programa 2 recurcividad.pdb
+C:\Users\Usuario\source\repos\Programa 2 recurcividad\obj\Debug\net8.0\Programa 2 recurcividad.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Usuario\source\repos\Programa 2 recurcividad\obj\Debug\net8.0\Programa 2 recurcividad.AssemblyInfoInputs.cache
+C:\Users\Usuario\source\repos\Programa 2 recurcividad\obj\Debug\net8.0\Programa 2 recurcividad.AssemblyInfo.cs
+C:\Users\Usuario\source\repos\Programa 2 recurcividad\obj\Debug\net8.0\Programa 2 recurcividad.csproj.CoreCompileInputs.cache
+C:\Users\Usuario\source\repos\Programa 2 recurcividad\obj\Debug\net8.0\Programa 2 recurcividad.dll
+C:\Users\Usuario\source\repos\Programa 2 recurcividad\obj\Debug\net8.0\refint\Programa 2 recurcividad.dll
+C:\Users\Usuario\source\repos\Programa 2 recurcividad\obj\Debug\net8.0\Programa 2 recurcividad.pdb
+C:\Users\Usuario\source\repos\Programa 2 recurcividad\obj\Debug\net8.0\Programa 2 recurcividad.genruntimeconfig.cache
+C:\Users\Usuario\source\repos\Programa 2 recurcividad\obj\Debug\net8.0\ref\Programa 2 recurcividad.dll
